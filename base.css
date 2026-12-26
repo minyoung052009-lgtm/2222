@@ -1,0 +1,44 @@
+/* Design tokens + base typography. Change the look here. */
+:root {
+  --yellow: #E5AC2F;
+  --gold: #B77B12;
+  --gold-ink: #855708;      /* gold dark enough for small text */
+  --cream: #FFF8E8;
+  --soft: #FFF0C7;
+  --white: #FFFFFF;
+  --ink: #493A2A;
+  --ink-2: #75685A;         /* secondary text, AA on cream */
+  --line: #EBDDBA;
+  --success: #6E9A70;
+  --success-ink: #46714A;
+  --success-bg: #EAF1E6;
+  --error: #C96555;
+  --error-ink: #9E4335;
+  --error-bg: #F9E6E1;
+  --warn: #D9822B;
+  --warn-ink: #94540F;
+  --warn-bg: #FCEBD6;
+  --r: 6px;
+  --r-s: 4px;
+  --font: "Be Vietnam Pro", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 15px/1.65 var(--font); }
+h1, h2, h3, h4 { margin: 0; line-height: 1.3; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 28px; letter-spacing: -.01em; }
+h2 { font-size: 19px; }
+h3 { font-size: 16px; }
+p { margin: 0; }
+a { color: var(--gold-ink); text-underline-offset: 3px; }
+img, svg, video, canvas { max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+ul, ol { margin: 0; padding-left: 20px; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.muted { color: var(--ink-2); }
+.small { font-size: 13px; }
+.num { font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 600px) { h1 { font-size: 23px; } h2 { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
